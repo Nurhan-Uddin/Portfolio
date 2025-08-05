@@ -1,0 +1,770 @@
+
+:root {
+  --font-family: "Inter", sans-serif;
+  --second-family: "Poppins", sans-serif;
+  --third-family: "Roboto", sans-serif;
+  --bg-black-900: #f2f2fc;
+  --bg-black-100: #fdf9ff;
+  --bg-black-50: #e8dfec;
+  --text-black-900: #302e4d;
+  --text-black-700: #504e70;
+}
+
+body.dark {
+    --bg-black-900: #151515;
+    --bg-black-100: #22222222;
+    --bg-black-50: #393939;
+    --text-black-900: #ffffff;
+    --text-black-700: #e9e9e9;
+
+}
+
+body{
+  background-color: #E5E5E5;
+  height: 150vh;
+}
+
+/* ======================= NAVBAR START ============================= */
+nav a.navbar-brand{
+    padding-bottom: 0;
+    
+}
+
+nav #navbarSupportedContent ul li a{
+    padding: 0 20px 0 20px;
+}
+
+nav a img{
+width: 150px;
+margin-top: -12px;
+margin-left: -10px;
+}
+
+nav #navbarSupportedContent ul li a {
+    padding: 8px 20px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 124%;
+    text-transform: capitalize;
+    color: #2b2b2b;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    transition: all 0.5s ease;
+}
+nav #navbarSupportedContent ul li a:hover {
+    background-color: #121212;  
+    color: #ffffff;
+    border: 1px solid #2b2b2b;
+}
+
+/* ======================= NAVBAR ENDS ============================= */
+
+/* ======================= BANNER START ============================= */
+#banner .container{
+  background-color: #ffffff51;
+}
+
+#banner .container .contains{
+padding:90px 1px 40px 60px ;
+}
+
+
+
+#banner .contains h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 48px;
+line-height: 124%;
+color: #2b2b2b;
+}
+
+#banner .contains h2 span{
+font-size: 40px;
+}
+
+#banner .contains p {
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+text-transform: capitalize;
+color: #767676;
+margin-top: 18px;
+}
+
+#banner .contains a{
+text-decoration: none;
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+text-align: center;
+color:#ffffff;
+border-radius: 5px;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+padding: 14px 32px;
+background: transparent;
+margin-top: 25px;
+border: 1px solid #121212;
+background-color: #121212;
+}
+#banner .contains a:hover{
+background: transparent;
+color: #121212; 
+transition: all ease-in-out 0.5s;
+}
+
+#banner .icon a{
+  color: #121212;
+  border: 1px solid #121212;
+  background-color: transparent;
+  padding: 6px 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin:10px 10px 0  0 ;
+}
+
+#banner img{
+  width: 500px;
+  height: 564px;
+  margin-top: -62px;
+} 
+/* ======================= BANNER ENDS ============================= */
+
+/* ======================= ABOUT START ============================= */
+#about_me{
+  margin-top: 100px;
+}
+
+#about_me h2{
+/* display: inline-block; */
+align-items: center; 
+justify-content: center;
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+/* text-align: center; */
+text-transform: capitalize;
+color: var(--skin-color);
+margin-bottom: 60px;
+border-bottom: 1px solid #1212123a;
+padding: 0 0 10px 0;
+
+}
+
+#about_me h4{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+text-transform: capitalize;
+}
+
+#about_me img{
+ width: 400px;
+}
+
+#about_me .about_contains{
+margin-top: 30px;
+}
+
+#about_me .about_contains p.key{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 160%;
+text-transform: capitalize;
+color: #767676;
+}
+
+
+#about_me p.pragraph{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+text-transform: capitalize;
+color: #767676; 
+}
+
+#about_me .cv a{
+text-decoration: none;
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 14px;
+text-transform: uppercase;
+color: #2b2b2b;
+display: inline-flex; 
+align-items: center;
+padding: 12px 16px;
+border: 1px solid #121212;
+margin-top: 10px;
+}
+
+
+#about_me .cv a:hover{
+color: #ffffff;
+background-color: #121212; 
+transition: ease-in-out 0.5s;
+} 
+
+#about_me .cv a span{
+  margin-left: 8px;
+}
+
+#about_me .scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+#about_me .scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#about_me .scroll-reveal {
+  transition: all 1s ease-out;
+  transition-delay: 0.3s;
+}
+/* ======================= ABOUT ENDS ============================= */
+
+
+/* ======================= PORTFOLIO START ============================= */
+#Portfolio{
+margin-top: 100px;
+}
+
+#Portfolio h2{
+/* display: inline-block; */
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+/* text-align: center; */
+text-transform: capitalize;
+color: #2b2b2b;
+margin-bottom: 60px;
+border-bottom: 1px solid #1212123b;
+padding: 0 0 10px 0;
+}
+
+
+
+#Portfolio .container{
+position: relative;
+overflow: hidden;
+}
+
+.portfolio_content {
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.portfolio_content:hover {
+  transform: scale(1.02);
+}
+
+#Portfolio .portfolio_content h3{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 14px;
+line-height: 124%;
+text-transform: capitalize;
+color: #2b2b2b;
+position: absolute;
+left: 25px;
+top: 14px;
+z-index: 55;
+background-color: #e9ecef;
+padding: 6px;
+opacity: 0;
+transform: translateY(-10px);
+transition: all 0.4s ease;
+}
+
+#Portfolio .portfolio_content p{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 12px;
+line-height: 124%;
+text-transform: capitalize;
+color: #2b2b2b;
+position: absolute;
+left: 25px;
+bottom: 0px;
+z-index: 55;
+background-color: #e9ecef;
+padding: 2px;
+opacity: 0;
+transform: translateY(-10px);
+transition: all 0.4s ease;
+}
+
+#Portfolio .portfolio_content a span{
+  text-decoration: none;
+  position: absolute;
+  top: 18px;
+  left: 330px;
+  z-index: 55;
+  background-color: #e9ecef;
+  display: flex;
+  align-items: center;
+  color: #2B2B2B;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.4s ease;
+}
+
+#Portfolio .portfolio_content:hover h3 {
+opacity: 1;
+transform: translateY(0);
+}
+
+#Portfolio .portfolio_content:hover p {
+opacity: 1;
+transform: translateY(0);
+}
+
+#Portfolio .portfolio_content:hover a span{
+opacity: 1;
+transform: translateY(0);
+}
+
+#Portfolio .portfolio_content img {
+  width: 100%;
+  height: 200px;
+  transition: transform 0.5s ease-in-out;
+}
+
+#Portfolio .portfolio_content:hover img {
+  transform: scale(1.1);
+}
+
+ #Portfolio .scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+#Portfolio .scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#Portfolio .scroll-reveal {
+  transition: all 1s ease-out;
+  transition-delay: 0.3s;
+}  
+
+/* ======================= PORTFOLIO ENDS ============================= */
+
+
+/* ======================= EDUCATION START ============================= */
+#education{
+margin-top: 40px; 
+}
+
+#education .container{
+ /* background-color: #ffffff4f; */
+ padding: 47px 0 39px 0;
+ position: relative;
+}
+
+
+#education h2{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+/* text-align: center; */
+text-transform: capitalize;
+color: #2b2b2b;
+border-bottom: 1px solid #767676;
+padding: 0 0 10px 0;
+}
+
+#education h6{
+display: inline-block;
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+text-align: center;
+text-transform: capitalize;
+color: #2b2b2b;
+border-bottom: 1px solid #767676;
+padding: 0 0 10px 0;
+margin-top: 30px;
+}
+
+
+
+#education h5{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 160%;
+text-transform: capitalize;
+color: #767676; 
+margin-top: 20px;
+margin-left: 20%;
+
+}
+
+#education h5 strong{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-height: 124%;
+text-transform: capitalize;
+color: #2b2b2b; 
+}
+
+#education p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 160%;
+text-transform: capitalize;
+color: #767676;
+margin-left: 600px;
+margin-top: -60px;
+margin-bottom: 0;
+}
+
+#education .education_text::before{
+  content: '';
+  position: absolute;
+  top: 19%;
+  bottom: -15px;
+  left: 48%;
+  width: 1px;
+  background-color: #242526;  
+}
+
+.education_text p strong{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+line-height: 124%;
+text-transform: capitalize;
+color: #2b2b2b;
+}
+
+#education .scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+#education .scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#education .scroll-reveal {
+  transition: all 1s ease-out;
+  transition-delay: 0.3s;
+} 
+
+
+
+
+
+/* ======================= EDUCATION ENDS ============================= */
+
+
+/* ======================= BLOG START ============================= */
+#blog{
+  margin-top: 40px;
+}
+
+#blog h2{
+/* display: inline-block; */
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+text-transform: capitalize;
+color: #2b2b2b;
+border-bottom: 1px solid #121212;
+padding: 0 0 10px 0;
+}
+
+#blog .blog_text p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 160%;
+text-transform: capitalize;
+color: #767676;
+margin-top: 20px; 
+}
+
+/* ======================= BLOG ENDS ============================= */
+
+
+/* ======================= CONTACT START ============================= */
+#contact {
+  margin-top: 40px;
+}
+
+#contact h2 {
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+/* text-align: center; */
+text-transform: capitalize;
+color: #2b2b2b;
+border-bottom: 1px solid #12121246;
+padding: 0 0 10px 0;
+}
+
+#contact p {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 18px;
+  color: #2b2b2b;
+  margin-top: 40px;
+  border-bottom: 1px solid #12121244;
+  padding-bottom: 4px;
+  display: inline-block;
+  margin-left: 143px;
+}
+
+#contact form {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#contact .form-layout {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 900px;
+}
+
+#contact .inputs-left,
+#contact .textarea-right {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#contact .inputs-left input,
+#contact .textarea-right textarea {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: var(--font-family);
+  font-size: 14px;
+  border: 1px solid #ADADAC;
+  outline: none;
+  box-sizing: border-box;
+  background-color: #f0f0f651;
+}
+
+#contact .textarea-right textarea {
+  height: 232px;
+  resize: vertical;
+}
+
+#contact form a{
+  text-decoration: none;
+  display: inline-block;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 14px;
+  color: #2b2b2b;
+  border: 1px solid #121212;
+  padding: 12px 24px;
+  margin-top: 30px;
+  background: transparent;
+  transition: all 0.3s ease-in-out;
+  margin-right: 61%;
+}
+
+#contact form a:hover {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+#contact .scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+#contact .scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#contact .scroll-reveal {
+  transition: all 1s ease-out;
+  transition-delay: 0.3s;
+} 
+/* ======================= CONTACT ENDS ============================= */
+
+
+/* ======================= OFFCANVAS 2 START ============================= */
+#offcanvasRight{
+ width: 85%; 
+}
+
+#offcanvasRight ul li a{
+    padding: 0 20px 0 20px;
+}
+
+ #offcanvasRight ul li a {
+    display: flex;
+    align-items: center; 
+    padding: 8px 20px;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 124%;
+    text-transform: capitalize;
+    color: #2b2b2b;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    transition: all 0.5s ease;
+}
+#offcanvasRight ul li a:hover {
+    background-color: #2b2b2b;  
+    color: #ffffff;
+    border: 1px solid #2b2b2b;
+}
+
+#offcanvasRight span{
+ display: inline-flex;
+ align-items: center;
+ margin-right: 20px;
+ 
+}
+
+#offcanvasRight .icon a{
+  color: #121212;
+  border: 1px solid #121212;
+  padding: 6px 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin:10px 4px 0  ;
+}
+
+#offcanvasRight .icon {
+padding-bottom: 30px;
+margin-left: 16px;
+}
+
+#offcanvasRight h5 img{
+ width: 170px;
+ margin-left: 20px;
+ margin-top: 10; 
+}
+
+/* ======================= OFFCANVAS 2 ENDS ============================= */
+
+
+/* ======================= SKILLS START ============================= */
+#resume .container{
+background-color: #ffffff4f;
+}
+
+#resume .container .skill{
+padding:90px 1px 40px 60px ;
+}
+
+#resume .html_design{
+ width: 70%;
+}
+#resume .progress{
+background-color:#b4b4b43e;
+}
+
+#resume h3{
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+/* text-align: center; */
+text-transform: capitalize;
+color: #2b2b2b;
+border-bottom: 1px solid #121212;
+padding: 0 0 6px 0;
+padding-top: 30px;   
+}
+
+#resume h2{
+display: inline-block;
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+text-transform: capitalize;
+color: #2b2b2b;
+border-bottom: 1px solid #121212;
+padding: 0 0 6px 0;  
+}
+
+#resume .progress-bar {
+  background: linear-gradient(to right, #03A9F4 #5500ff67);
+  width: 0;
+}
+
+#resume .education h2{
+display: inline-block;
+margin: 90px 0 0px 0; 
+font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 124%;
+text-transform: capitalize;
+color: #2b2b2b;
+border-bottom: 1px solid #121212;
+padding: 0 0 6px 0;   
+} 
+
+.education p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 15px;
+line-height: 160%;
+text-transform: capitalize;
+color: #767676;
+margin-top: 20px;
+}
+
+#resume  .scroll-reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+#resume  .scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#resume .scroll-reveal {
+  transition: all 1s ease-out;
+  transition-delay: 0.3s;
+} 
+
+
+/* ======================= SKILLS ENDS ============================= */
+
+
+
+
+
